@@ -4,7 +4,7 @@
 
 **Problem / need:** Prospective clients need clear information about services and an easy way to request a quote. Inspectors need a faster, consistent way to generate professional inspection reports from field notes.
 
-**Primary objectives:**
+### **Primary objectives:**
 
 * Provide a simple, professional website that communicates trust and services.
 
@@ -12,7 +12,7 @@
 
 * Provide a report generator workflow for inspectors to create and download inspection reports.
 
-**Target users:**
+### **Target users:**
 
 * Prospective clients (homeowners, buyers, landlords)
 
@@ -20,7 +20,7 @@
 
 * Admin/owner (optional, if you add content management later)
 
-**In scope:**
+### **In scope:**
 
 * Public pages: Home, Services, About Us, Contact Us
 
@@ -40,7 +40,7 @@
 
 * Automated scheduling system
 
-**Success criteria (measurable):**
+### **Success criteria (measurable):**
 
 * Visitor can find services + contact info within 2 clicks
 
