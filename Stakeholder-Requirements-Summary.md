@@ -124,7 +124,7 @@ The stakeholder will decide whether quote requests are handled on:
 
 * a separate Quote Request page.
 
-7. Acceptance Conditions (Stakeholder Approval)
+## 7. Acceptance Conditions (Stakeholder Approval)
 
 The stakeholder will consider the website acceptable when:
 
