@@ -18,15 +18,15 @@
 
 * Constein inspectors or any general inspectors
 
-* Admin/owner (optional, if you add content management later)
+* Admin/owner (not specific yet and limited to inspectors for now)
 
 ### **In scope**
 
 * Public pages: Home, Services, About Us, Contact Us
 
-* Service subpages: Home Inspection, Property Management, Engineering Consultants
+* Service subpages: Home Inspection, Property Management, Constructions Services, Engineering Consultants
 
-* “Request a Quote” CTA leading to a form (either on Contact Us or separate page)
+* “Request a Quote” CTA leading to a form
 
 * Home Inspection “Report Generator” interface to fill a form and download a generated report (PDF)
 
