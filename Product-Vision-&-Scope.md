@@ -47,3 +47,11 @@
 * Quote request form submission works reliably and is stored/sent
 
 * Inspector can generate and download a report end-to-end
+
+### **Personas**
+
+<img width="600" height="400" alt="Persona1" src="https://github.com/user-attachments/assets/6e605b24-aae0-42fa-9ba6-a56160965403" />
+<img width="600" height="400" alt="Persona2" src="https://github.com/user-attachments/assets/22d22ed3-c612-4ff2-a5a5-7c65d8e62fdb" />
+<img width="600" height="400" alt="Persona3" src="https://github.com/user-attachments/assets/0b05e963-5600-450c-b25e-57c296ce431e" />
+<img width="600" height="400" alt="Persona4" src="https://github.com/user-attachments/assets/ece4cf3c-0b80-4a97-8433-ba395d4437f1" />
+<img width="600" height="400" alt="Persona5" src="https://github.com/user-attachments/assets/15198585-dbc1-4c73-952c-c7814750aa39" />
